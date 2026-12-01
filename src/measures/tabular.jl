@@ -1,5 +1,5 @@
-# The measures of tabular datasets as TabArena (Erickson and 6 coauthors, 2025) scores them, which follow scikit-learn's
-# documented behaviour (Pedregosa and 18 coauthors, 2011).
+# The measures of tabular datasets as TabArena (Erickson et al., 2025) scores them, which follow scikit-learn's
+# documented behaviour (Pedregosa et al., 2011).
 
 """
 The measure that scores the predictions of a tabular dataset, by its Response Type, as TabArena

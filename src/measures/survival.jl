@@ -125,7 +125,7 @@ end
 """
 	integrated_score(loss, test_time, test_event, times, survival; train_time, train_event)
 
-The integrated survival Brier score (`loss = :brier`) of Graf, Schmoor, Sauerbrei and Schumacher (1999), or the
+The integrated survival Brier score (`loss = :brier`) of Graf et al. (1999), or the
 integrated survival log loss (`loss = :log`), of the predicted survival curves `survival` (a row per test row, a column
 per time of `times`). At each distinct test time t up to the time at which more than SURVIVAL_P_MAX of the test rows
 are no longer at risk, a row still alive at t scores the loss of its predicted survival S(t) against survival, weighted

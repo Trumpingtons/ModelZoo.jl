@@ -2,7 +2,7 @@
 # randomly drawn splits, one for each of `max_features` covariates drawn at random, at a threshold drawn uniformly
 # between the smallest and the largest value of that covariate in the node; the forest averages its trees. The settings
 # are those of scikit-learn's ExtraTreesClassifier and ExtraTreesRegressor as AutoGluon fits them (Pedregosa and 18
-# coauthors, 2011; Erickson and 6 coauthors, 2020): 300 trees, each on a bootstrap sample of the rows, grown until its
+# coauthors, 2011; Erickson et al., 2020): 300 trees, each on a bootstrap sample of the rows, grown until its
 # leaves are pure or it has 15000 leaves (splitting first the node whose split decreases the impurity the most), the
 # Gini impurity for classes and the squared error for numbers, √p covariates drawn for classes and all p for numbers.
 # A missing value is NaN: the threshold is drawn between the smallest and the largest value that is not missing, and the

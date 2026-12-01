@@ -10,15 +10,15 @@ curve = ModelZoo.survival_curve([5, 8, 12, 12, 20], [1, 0, 1, 1, 0])
 
 ## Measures
 
-**Tabular datasets**, by their Response Type, as TabArena (Erickson and 6 coauthors, 2025) scores them (`TABULAR_MEASURES`, `tabular_scores(response_type, truth, prediction)`):
+**Tabular datasets**, by their Response Type, as TabArena (Erickson et al., 2025) scores them (`TABULAR_MEASURES`, `tabular_scores(response_type, truth, prediction)`):
 
 - Continuous and Count: `rmse`, the root mean squared error;
 - Binary: `roc_auc`, the area under the ROC curve of the probability of the second class (Hanley and McNeil, 1982), ties counting one half;
-- Multiclass: `log_loss`, the mean negative log-likelihood, each probability kept within the machine precision of its type of 0 and 1, as scikit-learn keeps it (Pedregosa and 18 coauthors, 2011).
+- Multiclass: `log_loss`, the mean negative log-likelihood, each probability kept within the machine precision of its type of 0 and 1, as scikit-learn keeps it (Pedregosa et al., 2011).
 
 **Survival datasets**: the eight measures of the Low-Dimensional Survival Benchmark (Burk, Zobolas, Bischl, Bender, Wright and Sonabend, 2026), with its settings (`SURVIVAL_MEASURES`, `survival_scores(train_time, train_event, test_time, test_event, times, survival)`, where `survival` holds each test row's probability of surviving past each of `times`):
 
-- `harrell_c` and `uno_c`, the concordance indices of Harrell, Califf, Pryor, Lee and Rosati (1982) and of Uno, Cai, Pencina, D'Agostino and Wei (2011);
+- `harrell_c` and `uno_c`, the concordance indices of Harrell et al. (1982) and of Uno et al. (2011);
 - `isbs` and `isll`, the integrated survival Brier score (Graf, Schmoor, Sauerbrei and Schumacher, 1999) and log loss, and `isbs_erv` and `isll_erv`, their explained residual variation against the Kaplan-Meier estimate of the same training rows;
 - `dcalib`, D-calibration (Haider, Hoehn, Davis and Greiner, 2020), and `alpha_calib`, the calibration ratio of van Houwelingen (2000).
 
